@@ -1,8 +1,8 @@
 {
   "name": "coin-de-marrakech",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "private": true,
-  "description": "Coin De Marrakech multilingual restaurant website, interactive table builder and visual admin",
+  "description": "Coin De Marrakech V3 development demo — multilingual restaurant website and visual administration",
   "scripts": {
     "start": "node server/index.js",
     "dev": "node --watch server/index.js",
